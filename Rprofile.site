@@ -1,0 +1,13 @@
+local({
+  r <- getOption("repos")
+  r["ship"] <- "https://packages.qihs.uni-greifswald.de/repository/ship-snapshot-r/"
+  r["CRAN"] <- "https://cloud.r-project.org/"
+  options(
+    repos = r,
+    shiny.port = 3838,
+    shiny.host = "0.0.0.0",
+    warnPartialMatchArgs = TRUE,
+    warnPartialMatchDollar = TRUE,
+    warnPartialMatchAttr = TRUE
+  )
+})

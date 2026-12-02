@@ -1,0 +1,10 @@
+.git
+.gitlab
+.Rproj.user
+*.Rproj
+*.RData
+*.rds
+*.tar.gz
+!dataquieR.tar.gz
+work
+outputs
